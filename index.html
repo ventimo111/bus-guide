@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>벤티모 호텔 → 제주공항 버스 안내</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Noto+Sans+SC:wght@300;400;500;700&family=DM+Serif+Display:ital@0;1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LANG SWITCHER -->
+<div class="lang-bar">
+  <button class="lang-btn active" onclick="setLang('ko')">한국어</button>
+  <button class="lang-btn" onclick="setLang('en')">English</button>
+  <button class="lang-btn" onclick="setLang('zh')">中文</button>
+</div>
+
+<!-- ════════════════ 한국어 ════════════════ -->
+<div data-lang="ko" class="active">
+  <div class="hero">
+    <div class="hotel-badge">벤티모 호텔 앤 레지던스 제주</div>
+    <h1>공항가는 버스<br><em>안내</em></h1>
+    <p class="hero-subtitle">호텔에서 제주 국제공항까지</p>
+    <div class="route-arrow">
+      <div class="point">🏨 호텔</div>
+      <div class="arrow-icon">→</div>
+      <div class="point">🚌 버스</div>
+      <div class="arrow-icon">→</div>
+      <div class="point">✈️ 제주공항</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="map-card">
+      <div class="map-header">
+        <strong>🗺 약도</strong>
+        <span>호텔 주변 버스 정류장</span>
+      </div>
+      <div class="map-svg-wrap">
+        <svg viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" style="border-radius:8px;">
+          <defs>
+            <marker id="arrow-ko" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+          </defs>
+
+          <!-- bg -->
+          <rect width="680" height="420" fill="#EEF4F0" rx="8"/>
+
+          <!-- 연삼로 (horizontal main) y=230 -->
+          <rect x="0" y="218" width="680" height="26" fill="#D4E2DC"/>
+          <rect x="0" y="222" width="680" height="18" fill="#C6D9D2"/>
+          <line x1="0" y1="231" x2="680" y2="231" stroke="#B0C9C1" stroke-width="1" stroke-dasharray="16 7"/>
+
+          <!-- 연북로 (vertical) x=480 -->
+          <rect x="468" y="0" width="26" height="420" fill="#D4E2DC"/>
+          <rect x="472" y="0" width="18" height="420" fill="#C6D9D2"/>
+          <line x1="481" y1="0" x2="481" y2="420" stroke="#B0C9C1" stroke-width="1" stroke-dasharray="16 7"/>
+
+          <!-- 공항로 (horizontal top) y=90 -->
+          <rect x="0" y="78" width="680" height="22" fill="#D4E2DC"/>
+          <rect x="0" y="82" width="680" height="14" fill="#C6D9D2"/>
+
+          <!-- road labels -->
+          <text x="56" y="216" font-size="10" fill="#7A9E95" font-family="sans-serif" font-weight="500">연삼로</text>
+          <text x="488" y="60" font-size="10" fill="#7A9E95" font-family="sans-serif">연북로</text>
+          <text x="56" y="76" font-size="10" fill="#7A9E95" font-family="sans-serif">공항로</text>
+          <text x="481" y="252" font-size="9" fill="#7A9E95" font-family="sans-serif" text-anchor="middle">마리나사거리</text>
+
+          <!-- blocks -->
+          <rect x="20" y="15" width="130" height="55" fill="#D9EBE4" rx="5" opacity="0.6"/>
+          <rect x="170" y="15" width="280" height="55" fill="#D9EBE4" rx="5" opacity="0.5"/>
+          <rect x="20" y="108" width="200" height="100" fill="#D9EBE4" rx="5" opacity="0.5"/>
+          <rect x="240" y="108" width="210" height="100" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="20" y="254" width="130" height="90" fill="#D9EBE4" rx="5" opacity="0.5"/>
+          <rect x="170" y="254" width="280" height="90" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="20" y="360" width="430" height="50" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="508" y="108" width="152" height="90" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="508" y="254" width="152" height="110" fill="#D9EBE4" rx="5" opacity="0.4"/>
+
+          <!-- Airport -->
+          <rect x="495" y="16" width="165" height="54" rx="10" fill="#1a6b5e"/>
+          <text x="577" y="40" text-anchor="middle" font-size="12" fill="white" font-family="sans-serif" font-weight="bold">✈ 제주</text>
+          <text x="577" y="57" text-anchor="middle" font-size="12" fill="white" font-family="sans-serif" font-weight="bold">국제공항</text>
+
+          <!-- Hotel -->
+          <rect x="90" y="254" width="132" height="54" rx="10" fill="#f5763a"/>
+          <text x="156" y="277" text-anchor="middle" font-size="10" fill="white" font-family="sans-serif" font-weight="bold">🏨 벤티모 호텔</text>
+          <text x="156" y="293" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.85)" font-family="sans-serif">앤 레지던스 제주</text>
+
+          <!-- CU 편의점 (호텔 좌측) -->
+          <rect x="30" y="262" width="56" height="38" rx="8" fill="#0054A6"/>
+          <text x="58" y="278" text-anchor="middle" font-size="11" fill="white" font-family="sans-serif" font-weight="900">CU</text>
+          <text x="58" y="291" text-anchor="middle" font-size="7.5" fill="rgba(255,255,255,0.85)" font-family="sans-serif">편의점</text>
+
+          <!-- Stop 1: 신광사거리 (west on 연삼로) -->
+          <circle cx="56" cy="231" r="17" fill="#ffc843" stroke="white" stroke-width="2.5"/>
+          <text x="56" y="236" text-anchor="middle" font-size="10" fill="#3a3530" font-family="sans-serif" font-weight="bold">331</text>
+          <rect x="16" y="252" width="80" height="34" fill="rgba(255,255,255,0.92)" rx="6"/>
+          <text x="56" y="266" text-anchor="middle" font-size="9" fill="#2a2420" font-family="sans-serif" font-weight="bold">신광사거리</text>
+          <text x="56" y="278" text-anchor="middle" font-size="8.5" fill="#6b5f58" font-family="sans-serif">정류장</text>
+
+          <!-- Stop 2: 연동입구 (on 연북로, north of 마리나사거리) -->
+          <circle cx="481" cy="148" r="17" fill="#1d6fa4" stroke="white" stroke-width="2.5"/>
+          <text x="481" y="143" text-anchor="middle" font-size="8.5" fill="white" font-family="sans-serif" font-weight="bold">453</text>
+          <text x="481" y="155" text-anchor="middle" font-size="8" fill="white" font-family="sans-serif">465·466</text>
+          <rect x="502" y="134" width="88" height="34" fill="rgba(255,255,255,0.92)" rx="6"/>
+          <text x="546" y="148" text-anchor="middle" font-size="9" fill="#2a2420" font-family="sans-serif" font-weight="bold">연동입구</text>
+          <text x="546" y="161" text-anchor="middle" font-size="8.5" fill="#6b5f58" font-family="sans-serif">정류장</text>
+
+          <!-- walk path: hotel → 신광사거리 -->
+          <path d="M 90 275 L 73 245" stroke="#f5763a" stroke-width="2" stroke-dasharray="5 3.5" fill="none" marker-end="url(#arrow-ko)"/>
+          <rect x="52" y="294" width="76" height="15" fill="rgba(255,255,255,0.85)" rx="4"/>
+          <text x="90" y="305" text-anchor="middle" font-size="8.5" fill="#c05020" font-family="sans-serif" font-weight="bold">🚶 도보 1분</text>
+
+          <!-- walk path: hotel → 연동입구 (east along 연삼로 → north on 연북로) -->
+          <path d="M 222 281 L 460 231 Q 471 231 471 219 L 471 165" stroke="#f5763a" stroke-width="2" stroke-dasharray="5 3.5" fill="none" marker-end="url(#arrow-ko)"/>
+          <rect x="295" y="236" width="76" height="15" fill="rgba(255,255,255,0.85)" rx="4"/>
+          <text x="333" y="247" text-anchor="middle" font-size="8.5" fill="#c05020" font-family="sans-serif" font-weight="bold">🚶 도보 8분</text>
+
+          <!-- bus route 331 → airport -->
+          <path d="M 73 218 L 460 218 Q 472 218 472 206 L 472 96" stroke="#ffc843" stroke-width="2.5" stroke-dasharray="7 4" fill="none" marker-end="url(#arrow-ko)"/>
+          <rect x="220" y="204" width="44" height="14" fill="rgba(255,255,255,0.85)" rx="4"/>
+          <text x="242" y="215" text-anchor="middle" font-size="8.5" fill="#a07000" font-family="sans-serif" font-weight="bold">331번</text>
+
+          <!-- bus route 453/465/466 → airport (north on 연북로 then east) -->
+          <path d="M 481 131 L 481 96 L 495 90" stroke="#1d6fa4" stroke-width="2" stroke-dasharray="7 4" fill="none" marker-end="url(#arrow-ko)"/>
+          <path d="M 530 82 L 530 70" stroke="#1d6fa4" stroke-width="1.5" stroke-dasharray="5 3" fill="none" marker-end="url(#arrow-ko)"/>
+          <path d="M 506 82 L 520 70" stroke="#ffc843" stroke-width="1.5" stroke-dasharray="5 3" fill="none" marker-end="url(#arrow-ko)"/>
+
+          <!-- legend -->
+          <rect x="16" y="362" width="390" height="50" rx="8" fill="rgba(255,255,255,0.88)" stroke="rgba(0,0,0,0.07)" stroke-width="1"/>
+          <line x1="30" y1="380" x2="60" y2="380" stroke="#f5763a" stroke-width="2" stroke-dasharray="5 3"/>
+          <text x="68" y="384" font-size="9" fill="#5a4f48" font-family="sans-serif">도보 이동 경로</text>
+          <circle cx="38" cy="400" r="7" fill="#ffc843" stroke="white" stroke-width="1.5"/>
+          <text x="38" y="404" text-anchor="middle" font-size="8" fill="#3a3530" font-family="sans-serif" font-weight="bold">331</text>
+          <text x="54" y="404" font-size="9" fill="#5a4f48" font-family="sans-serif">331번 버스 노선</text>
+          <circle cx="168" cy="400" r="7" fill="#1d6fa4" stroke="white" stroke-width="1.5"/>
+          <text x="168" y="404" text-anchor="middle" font-size="7.5" fill="white" font-family="sans-serif" font-weight="bold">453</text>
+          <text x="184" y="404" font-size="9" fill="#5a4f48" font-family="sans-serif">453·465·466번 버스</text>
+          <rect x="298" y="374" width="12" height="12" rx="3" fill="#0054A6"/>
+          <text x="318" y="384" font-size="9" fill="#5a4f48" font-family="sans-serif">CU 편의점</text>
+          <rect x="298" y="394" width="12" height="12" rx="3" fill="#f5763a"/>
+          <text x="318" y="404" font-size="9" fill="#5a4f48" font-family="sans-serif">벤티모 호텔</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="map-link-note">
+      <strong>지도앱 연결 안내</strong>
+      <p>Google Maps는 장소명 검색을 우선 사용하고, 저장된 좌표는 검색 정확도 보조용으로 함께 유지합니다. 네이버 지도는 이름과 좌표를 함께 전달합니다.</p>
+    </div>
+
+    <p class="section-label">경로 ① — 331번 버스</p>
+
+    <div class="route-card">
+      <div class="route-header">
+        <div class="route-num">331</div>
+        <div class="route-info">
+          <h2>신광사거리 정류장 출발</h2>
+          <div class="stop-tag"><span class="icon">📍</span> 호텔 서쪽, 도보 약 1분</div>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot start">🏨</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">벤티모 호텔 출발</div>
+            <div class="step-desc">호텔 정문 나와 연삼로 따라 북쪽(공항 방향)으로 직진</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot bus">🚌</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">신광사거리 정류장</div>
+            <div class="step-desc">
+              도보 약 1분 (80m)<br>
+              <span class="chip chip-bus">331번</span> 버스 탑승<br>
+              <span class="chip chip-time">소요 약 10분</span>
+              <span class="chip chip-fare">요금 1,200원</span>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot end">✈</div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">제주 국제공항 도착</div>
+            <div class="step-desc">공항 1층 버스 정류장에서 하차</div>
+          </div>
+        </div>
+      </div>
+      <div class="route-nav">
+        <a class="route-nav-btn google" href="#" onclick="openGoogleRoute1(event)">
+          <svg width="15" height="15" viewBox="0 0 48 48"><path d="M44 24c0-11.05-8.95-20-20-20S4 12.95 4 24s8.95 20 20 20 20-8.95 20-20z" fill="#4285F4"/><path d="M24 14c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10z" fill="#fff"/></svg>
+          Google Maps
+        </a>
+        <a class="route-nav-btn naver" href="#" onclick="openNaverRoute1(event)">
+          <svg width="15" height="15" viewBox="0 0 24 24"><path d="M13.52 12.285L10.144 7H7v10h3.48V12.715L14.256 18H17V8h-3.48v4.285z" fill="#009944"/></svg>
+          네이버 지도
+        </a>
+      </div>
+    </div>
+
+    <p class="section-label">경로 ② — 453 · 465 · 466번 버스</p>
+
+    <div class="route-card">
+      <div class="route-header">
+        <div class="route-num multi">
+          <span>453</span>
+          <span>465</span>
+          <span>466</span>
+        </div>
+        <div class="route-info">
+          <h2>연동입구 정류장 출발</h2>
+          <div class="stop-tag"><span class="icon">📍</span> 호텔 동쪽, 도보 약 8분</div>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot start">🏨</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">벤티모 호텔 출발</div>
+            <div class="step-desc">호텔 정문 나와 연삼로 따라 남쪽으로 직진</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot bus blue">🚌</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">연동입구 정류장</div>
+            <div class="step-desc">
+              도보 약 8분 (650m)<br>
+              <span class="chip chip-bus blue">453번</span>
+              <span class="chip chip-bus blue">465번</span>
+              <span class="chip chip-bus blue">466번</span> 중 먼저 오는 버스 탑승<br>
+              <span class="chip chip-time">소요 약 10~15분</span>
+              <span class="chip chip-fare">요금 1,200원</span>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot end">✈</div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">제주 국제공항 도착</div>
+            <div class="step-desc">공항 1층 버스 정류장에서 하차</div>
+          </div>
+        </div>
+      </div>
+      <div class="route-nav">
+        <a class="route-nav-btn google" href="#" onclick="openGoogleRoute2(event)">
+          <svg width="15" height="15" viewBox="0 0 48 48"><path d="M44 24c0-11.05-8.95-20-20-20S4 12.95 4 24s8.95 20 20 20 20-8.95 20-20z" fill="#4285F4"/><path d="M24 14c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10z" fill="#fff"/></svg>
+          Google Maps
+        </a>
+        <a class="route-nav-btn naver" href="#" onclick="openNaverRoute2(event)">
+          <svg width="15" height="15" viewBox="0 0 24 24"><path d="M13.52 12.285L10.144 7H7v10h3.48V12.715L14.256 18H17V8h-3.48v4.285z" fill="#009944"/></svg>
+          네이버 지도
+        </a>
+      </div>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-icon">💡</div>
+      <div class="tip-text">
+        <strong>이용 안내</strong><br>
+        현금 또는 교통카드 사용 가능합니다. 교통카드 이용 시 환승 할인이 적용됩니다. 두 경로 모두 공항까지 약 10~15분 소요됩니다.
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <strong>벤티모 호텔 앤 레지던스 제주</strong><br>
+    제주특별자치도 제주시 연삼로 14
+  </div>
+</div>
+
+<!-- ════════════════ ENGLISH ════════════════ -->
+<div data-lang="en">
+  <div class="hero">
+    <div class="hotel-badge">Ventimo Hotel &amp; Residence Jeju</div>
+    <h1>Bus Guide to<br><em>the Airport</em></h1>
+    <p class="hero-subtitle">From the hotel to Jeju International Airport</p>
+    <div class="route-arrow">
+      <div class="point">🏨 Hotel</div>
+      <div class="arrow-icon">→</div>
+      <div class="point">🚌 Bus</div>
+      <div class="arrow-icon">→</div>
+      <div class="point">✈️ Airport</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="map-card">
+      <div class="map-header">
+        <strong>🗺 Map</strong>
+        <span>Bus stops near the hotel</span>
+      </div>
+      <div class="map-svg-wrap">
+        <svg viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" style="border-radius:8px;">
+          <defs>
+            <marker id="arrow-en" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+          </defs>
+          <rect width="680" height="420" fill="#EEF4F0" rx="8"/>
+          <rect x="0" y="218" width="680" height="26" fill="#D4E2DC"/>
+          <rect x="0" y="222" width="680" height="18" fill="#C6D9D2"/>
+          <line x1="0" y1="231" x2="680" y2="231" stroke="#B0C9C1" stroke-width="1" stroke-dasharray="16 7"/>
+          <rect x="468" y="0" width="26" height="420" fill="#D4E2DC"/>
+          <rect x="472" y="0" width="18" height="420" fill="#C6D9D2"/>
+          <line x1="481" y1="0" x2="481" y2="420" stroke="#B0C9C1" stroke-width="1" stroke-dasharray="16 7"/>
+          <rect x="0" y="78" width="680" height="22" fill="#D4E2DC"/>
+          <rect x="0" y="82" width="680" height="14" fill="#C6D9D2"/>
+          <text x="56" y="216" font-size="10" fill="#7A9E95" font-family="sans-serif">Yeonsam-ro</text>
+          <text x="488" y="60" font-size="10" fill="#7A9E95" font-family="sans-serif">Yeonbuk-ro</text>
+          <text x="56" y="76" font-size="10" fill="#7A9E95" font-family="sans-serif">Gonghang-ro (Airport Rd)</text>
+          <text x="481" y="252" font-size="9" fill="#7A9E95" font-family="sans-serif" text-anchor="middle">Marina Intersection</text>
+          <rect x="20" y="15" width="130" height="55" fill="#D9EBE4" rx="5" opacity="0.6"/>
+          <rect x="170" y="15" width="280" height="55" fill="#D9EBE4" rx="5" opacity="0.5"/>
+          <rect x="20" y="108" width="200" height="100" fill="#D9EBE4" rx="5" opacity="0.5"/>
+          <rect x="240" y="108" width="210" height="100" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="20" y="254" width="130" height="90" fill="#D9EBE4" rx="5" opacity="0.5"/>
+          <rect x="170" y="254" width="280" height="90" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="20" y="360" width="430" height="50" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="508" y="108" width="152" height="90" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="508" y="254" width="152" height="110" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="495" y="16" width="165" height="54" rx="10" fill="#1a6b5e"/>
+          <text x="577" y="40" text-anchor="middle" font-size="11" fill="white" font-family="sans-serif" font-weight="bold">✈ Jeju Intl</text>
+          <text x="577" y="57" text-anchor="middle" font-size="11" fill="white" font-family="sans-serif" font-weight="bold">Airport</text>
+          <!-- Hotel -->
+          <rect x="90" y="254" width="132" height="54" rx="10" fill="#f5763a"/>
+          <text x="156" y="277" text-anchor="middle" font-size="10" fill="white" font-family="sans-serif" font-weight="bold">🏨 Ventimo Hotel</text>
+          <text x="156" y="293" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.85)" font-family="sans-serif">&amp; Residence Jeju</text>
+          <!-- CU convenience store (left of hotel) -->
+          <rect x="30" y="262" width="56" height="38" rx="8" fill="#0054A6"/>
+          <text x="58" y="278" text-anchor="middle" font-size="11" fill="white" font-family="sans-serif" font-weight="900">CU</text>
+          <text x="58" y="291" text-anchor="middle" font-size="7.5" fill="rgba(255,255,255,0.85)" font-family="sans-serif">Store</text>
+          <circle cx="56" cy="231" r="17" fill="#ffc843" stroke="white" stroke-width="2.5"/>
+          <text x="56" y="236" text-anchor="middle" font-size="10" fill="#3a3530" font-family="sans-serif" font-weight="bold">331</text>
+          <rect x="12" y="252" width="88" height="34" fill="rgba(255,255,255,0.92)" rx="6"/>
+          <text x="56" y="266" text-anchor="middle" font-size="8.5" fill="#2a2420" font-family="sans-serif" font-weight="bold">Shingwang</text>
+          <text x="56" y="278" text-anchor="middle" font-size="8" fill="#6b5f58" font-family="sans-serif">Intersection Stop</text>
+          <circle cx="481" cy="148" r="17" fill="#1d6fa4" stroke="white" stroke-width="2.5"/>
+          <text x="481" y="143" text-anchor="middle" font-size="8.5" fill="white" font-family="sans-serif" font-weight="bold">453</text>
+          <text x="481" y="155" text-anchor="middle" font-size="8" fill="white" font-family="sans-serif">465·466</text>
+          <rect x="502" y="134" width="92" height="34" fill="rgba(255,255,255,0.92)" rx="6"/>
+          <text x="548" y="148" text-anchor="middle" font-size="8.5" fill="#2a2420" font-family="sans-serif" font-weight="bold">Yeondong</text>
+          <text x="548" y="161" text-anchor="middle" font-size="8" fill="#6b5f58" font-family="sans-serif">Entrance Stop</text>
+          <path d="M 90 275 L 73 245" stroke="#f5763a" stroke-width="2" stroke-dasharray="5 3.5" fill="none" marker-end="url(#arrow-en)"/>
+          <rect x="52" y="294" width="80" height="15" fill="rgba(255,255,255,0.85)" rx="4"/>
+          <text x="92" y="305" text-anchor="middle" font-size="8.5" fill="#c05020" font-family="sans-serif" font-weight="bold">🚶 1 min walk</text>
+          <path d="M 222 281 L 460 231 Q 471 231 471 219 L 471 165" stroke="#f5763a" stroke-width="2" stroke-dasharray="5 3.5" fill="none" marker-end="url(#arrow-en)"/>
+          <rect x="295" y="236" width="80" height="15" fill="rgba(255,255,255,0.85)" rx="4"/>
+          <text x="335" y="247" text-anchor="middle" font-size="8.5" fill="#c05020" font-family="sans-serif" font-weight="bold">🚶 8 min walk</text>
+          <path d="M 73 218 L 460 218 Q 472 218 472 206 L 472 96" stroke="#ffc843" stroke-width="2.5" stroke-dasharray="7 4" fill="none" marker-end="url(#arrow-en)"/>
+          <rect x="222" y="204" width="50" height="14" fill="rgba(255,255,255,0.85)" rx="4"/>
+          <text x="247" y="215" text-anchor="middle" font-size="8.5" fill="#a07000" font-family="sans-serif" font-weight="bold">Bus 331</text>
+          <path d="M 481 131 L 481 96 L 495 90" stroke="#1d6fa4" stroke-width="2" stroke-dasharray="7 4" fill="none" marker-end="url(#arrow-en)"/>
+          <path d="M 530 82 L 530 70" stroke="#1d6fa4" stroke-width="1.5" stroke-dasharray="5 3" fill="none" marker-end="url(#arrow-en)"/>
+          <path d="M 506 82 L 520 70" stroke="#ffc843" stroke-width="1.5" stroke-dasharray="5 3" fill="none" marker-end="url(#arrow-en)"/>
+          <rect x="16" y="362" width="400" height="50" rx="8" fill="rgba(255,255,255,0.88)" stroke="rgba(0,0,0,0.07)" stroke-width="1"/>
+          <line x1="30" y1="380" x2="60" y2="380" stroke="#f5763a" stroke-width="2" stroke-dasharray="5 3"/>
+          <text x="68" y="384" font-size="9" fill="#5a4f48" font-family="sans-serif">Walking route</text>
+          <circle cx="38" cy="400" r="7" fill="#ffc843" stroke="white" stroke-width="1.5"/>
+          <text x="38" y="404" text-anchor="middle" font-size="8" fill="#3a3530" font-family="sans-serif" font-weight="bold">331</text>
+          <text x="54" y="404" font-size="9" fill="#5a4f48" font-family="sans-serif">Bus 331 route</text>
+          <circle cx="168" cy="400" r="7" fill="#1d6fa4" stroke="white" stroke-width="1.5"/>
+          <text x="168" y="404" text-anchor="middle" font-size="7.5" fill="white" font-family="sans-serif" font-weight="bold">453</text>
+          <text x="184" y="404" font-size="9" fill="#5a4f48" font-family="sans-serif">Bus 453/465/466 route</text>
+          <rect x="312" y="374" width="12" height="12" rx="3" fill="#0054A6"/>
+          <text x="332" y="384" font-size="9" fill="#5a4f48" font-family="sans-serif">CU Store</text>
+          <rect x="312" y="394" width="12" height="12" rx="3" fill="#f5763a"/>
+          <text x="332" y="404" font-size="9" fill="#5a4f48" font-family="sans-serif">Ventimo Hotel</text>
+        </svg>
+      </div>
+      <div class="map-nav" style="display:none"></div>
+    </div>
+
+    <div class="map-link-note">
+      <strong>Map app link behavior</strong>
+      <p>Google Maps opens with place-name based routing first, while the saved coordinates remain as a backup hint for accuracy. Naver Map receives both the place name and coordinates.</p>
+    </div>
+
+    <p class="section-label">Route ① — Bus 331</p>
+
+    <div class="route-card">
+      <div class="route-header">
+        <div class="route-num">331</div>
+        <div class="route-info">
+          <h2>From Shingwang Intersection Stop</h2>
+          <div class="stop-tag"><span class="icon">📍</span> West of hotel, ~1 min walk</div>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot start">🏨</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">Leave the hotel</div>
+            <div class="step-desc">Exit the main entrance and walk north along Yeonsam-ro toward the airport</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot bus">🚌</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">Shingwang Intersection Stop</div>
+            <div class="step-desc">
+              Walk ~1 min (80 m)<br>
+              Board <span class="chip chip-bus">Bus 331</span><br>
+              <span class="chip chip-time">~10 min ride</span>
+              <span class="chip chip-fare">₩1,200</span>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot end">✈</div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">Jeju International Airport</div>
+            <div class="step-desc">Alight at the 1F bus stop at the airport</div>
+          </div>
+        </div>
+      </div>
+      <div class="route-nav">
+        <a class="route-nav-btn google" href="#" onclick="openGoogleRoute1(event)">
+          <svg width="15" height="15" viewBox="0 0 48 48"><path d="M44 24c0-11.05-8.95-20-20-20S4 12.95 4 24s8.95 20 20 20 20-8.95 20-20z" fill="#4285F4"/><path d="M24 14c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10z" fill="#fff"/></svg>
+          Google Maps
+        </a>
+        <a class="route-nav-btn naver" href="#" onclick="openNaverRoute1(event)">
+          <svg width="15" height="15" viewBox="0 0 24 24"><path d="M13.52 12.285L10.144 7H7v10h3.48V12.715L14.256 18H17V8h-3.48v4.285z" fill="#009944"/></svg>
+          Naver Map
+        </a>
+      </div>
+    </div>
+
+    <p class="section-label">Route ② — Bus 453 · 465 · 466</p>
+
+    <div class="route-card">
+      <div class="route-header">
+        <div class="route-num multi">
+          <span>453</span>
+          <span>465</span>
+          <span>466</span>
+        </div>
+        <div class="route-info">
+          <h2>From Yeondong Entrance Stop</h2>
+          <div class="stop-tag"><span class="icon">📍</span> East of hotel, ~8 min walk</div>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot start">🏨</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">Leave the hotel</div>
+            <div class="step-desc">Exit the main entrance and walk south along Yeonsam-ro</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot bus blue">🚌</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">Yeondong Entrance Stop</div>
+            <div class="step-desc">
+              Walk ~8 min (650 m)<br>
+              Board whichever arrives first:
+              <span class="chip chip-bus blue">453</span>
+              <span class="chip chip-bus blue">465</span>
+              <span class="chip chip-bus blue">466</span><br>
+              <span class="chip chip-time">~10–15 min ride</span>
+              <span class="chip chip-fare">₩1,200</span>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot end">✈</div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">Jeju International Airport</div>
+            <div class="step-desc">Alight at the 1F bus stop at the airport</div>
+          </div>
+        </div>
+      </div>
+      <div class="route-nav">
+        <a class="route-nav-btn google" href="#" onclick="openGoogleRoute2(event)">
+          <svg width="15" height="15" viewBox="0 0 48 48"><path d="M44 24c0-11.05-8.95-20-20-20S4 12.95 4 24s8.95 20 20 20 20-8.95 20-20z" fill="#4285F4"/><path d="M24 14c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10z" fill="#fff"/></svg>
+          Google Maps
+        </a>
+        <a class="route-nav-btn naver" href="#" onclick="openNaverRoute2(event)">
+          <svg width="15" height="15" viewBox="0 0 24 24"><path d="M13.52 12.285L10.144 7H7v10h3.48V12.715L14.256 18H17V8h-3.48v4.285z" fill="#009944"/></svg>
+          Naver Map
+        </a>
+      </div>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-icon">💡</div>
+      <div class="tip-text">
+        <strong>Travel Tips</strong><br>
+        Cash or T-money card accepted. Both routes take about 10–15 minutes. A transit card saves money with transfer discounts.
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <strong>Ventimo Hotel &amp; Residence Jeju</strong><br>
+    14 Yeonsam-ro, Jeju-si, Jeju, South Korea
+  </div>
+</div>
+
+<!-- ════════════════ 中文 ════════════════ -->
+<div data-lang="zh">
+  <div class="hero">
+    <div class="hotel-badge">济州凡提摩酒店及公寓</div>
+    <h1>乘公交车<br><em>去机场</em></h1>
+    <p class="hero-subtitle">从酒店前往济州国际机场</p>
+    <div class="route-arrow">
+      <div class="point">🏨 酒店</div>
+      <div class="arrow-icon">→</div>
+      <div class="point">🚌 公交</div>
+      <div class="arrow-icon">→</div>
+      <div class="point">✈️ 机场</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="map-card">
+      <div class="map-header">
+        <strong>🗺 简略地图</strong>
+        <span>酒店附近公交站</span>
+      </div>
+      <div class="map-svg-wrap">
+        <svg viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" style="border-radius:8px;">
+          <defs>
+            <marker id="arrow-zh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </marker>
+          </defs>
+          <rect width="680" height="420" fill="#EEF4F0" rx="8"/>
+          <rect x="0" y="218" width="680" height="26" fill="#D4E2DC"/>
+          <rect x="0" y="222" width="680" height="18" fill="#C6D9D2"/>
+          <line x1="0" y1="231" x2="680" y2="231" stroke="#B0C9C1" stroke-width="1" stroke-dasharray="16 7"/>
+          <rect x="468" y="0" width="26" height="420" fill="#D4E2DC"/>
+          <rect x="472" y="0" width="18" height="420" fill="#C6D9D2"/>
+          <line x1="481" y1="0" x2="481" y2="420" stroke="#B0C9C1" stroke-width="1" stroke-dasharray="16 7"/>
+          <rect x="0" y="78" width="680" height="22" fill="#D4E2DC"/>
+          <rect x="0" y="82" width="680" height="14" fill="#C6D9D2"/>
+          <text x="56" y="216" font-size="10" fill="#7A9E95" font-family="sans-serif">连三路</text>
+          <text x="488" y="60" font-size="10" fill="#7A9E95" font-family="sans-serif">涟北路</text>
+          <text x="56" y="76" font-size="10" fill="#7A9E95" font-family="sans-serif">机场路</text>
+          <text x="481" y="252" font-size="9" fill="#7A9E95" font-family="sans-serif" text-anchor="middle">玛丽娜十字路口</text>
+          <rect x="20" y="15" width="130" height="55" fill="#D9EBE4" rx="5" opacity="0.6"/>
+          <rect x="170" y="15" width="280" height="55" fill="#D9EBE4" rx="5" opacity="0.5"/>
+          <rect x="20" y="108" width="200" height="100" fill="#D9EBE4" rx="5" opacity="0.5"/>
+          <rect x="240" y="108" width="210" height="100" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="20" y="254" width="130" height="90" fill="#D9EBE4" rx="5" opacity="0.5"/>
+          <rect x="170" y="254" width="280" height="90" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="20" y="360" width="430" height="50" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="508" y="108" width="152" height="90" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="508" y="254" width="152" height="110" fill="#D9EBE4" rx="5" opacity="0.4"/>
+          <rect x="495" y="16" width="165" height="54" rx="10" fill="#1a6b5e"/>
+          <text x="577" y="40" text-anchor="middle" font-size="12" fill="white" font-family="sans-serif" font-weight="bold">✈ 济州</text>
+          <text x="577" y="57" text-anchor="middle" font-size="12" fill="white" font-family="sans-serif" font-weight="bold">国际机场</text>
+          <rect x="90" y="254" width="132" height="54" rx="10" fill="#f5763a"/>
+          <text x="156" y="277" text-anchor="middle" font-size="11" fill="white" font-family="sans-serif" font-weight="bold">🏨 凡提摩酒店</text>
+          <text x="156" y="293" text-anchor="middle" font-size="9" fill="rgba(255,255,255,0.85)" font-family="sans-serif">及公寓 济州</text>
+          <rect x="30" y="262" width="56" height="38" rx="8" fill="#0054A6"/>
+          <text x="58" y="278" text-anchor="middle" font-size="11" fill="white" font-family="sans-serif" font-weight="900">CU</text>
+          <text x="58" y="291" text-anchor="middle" font-size="7.5" fill="rgba(255,255,255,0.85)" font-family="sans-serif">便利店</text>
+          <circle cx="56" cy="231" r="17" fill="#ffc843" stroke="white" stroke-width="2.5"/>
+          <text x="56" y="236" text-anchor="middle" font-size="10" fill="#3a3530" font-family="sans-serif" font-weight="bold">331</text>
+          <rect x="14" y="252" width="84" height="34" fill="rgba(255,255,255,0.92)" rx="6"/>
+          <text x="56" y="266" text-anchor="middle" font-size="9" fill="#2a2420" font-family="sans-serif" font-weight="bold">新光十字路口</text>
+          <text x="56" y="278" text-anchor="middle" font-size="8.5" fill="#6b5f58" font-family="sans-serif">公交站</text>
+          <circle cx="481" cy="148" r="17" fill="#1d6fa4" stroke="white" stroke-width="2.5"/>
+          <text x="481" y="143" text-anchor="middle" font-size="8.5" fill="white" font-family="sans-serif" font-weight="bold">453</text>
+          <text x="481" y="155" text-anchor="middle" font-size="8" fill="white" font-family="sans-serif">465·466</text>
+          <rect x="502" y="134" width="82" height="34" fill="rgba(255,255,255,0.92)" rx="6"/>
+          <text x="543" y="148" text-anchor="middle" font-size="9" fill="#2a2420" font-family="sans-serif" font-weight="bold">涟洞入口</text>
+          <text x="543" y="161" text-anchor="middle" font-size="8.5" fill="#6b5f58" font-family="sans-serif">公交站</text>
+          <path d="M 90 275 L 73 245" stroke="#f5763a" stroke-width="2" stroke-dasharray="5 3.5" fill="none" marker-end="url(#arrow-zh)"/>
+          <rect x="52" y="294" width="88" height="15" fill="rgba(255,255,255,0.85)" rx="4"/>
+          <text x="96" y="305" text-anchor="middle" font-size="8.5" fill="#c05020" font-family="sans-serif" font-weight="bold">🚶 步行约1分钟</text>
+          <path d="M 222 281 L 460 231 Q 471 231 471 219 L 471 165" stroke="#f5763a" stroke-width="2" stroke-dasharray="5 3.5" fill="none" marker-end="url(#arrow-zh)"/>
+          <rect x="292" y="236" width="88" height="15" fill="rgba(255,255,255,0.85)" rx="4"/>
+          <text x="336" y="247" text-anchor="middle" font-size="8.5" fill="#c05020" font-family="sans-serif" font-weight="bold">🚶 步行约8分钟</text>
+          <path d="M 73 218 L 460 218 Q 472 218 472 206 L 472 96" stroke="#ffc843" stroke-width="2.5" stroke-dasharray="7 4" fill="none" marker-end="url(#arrow-zh)"/>
+          <rect x="218" y="204" width="50" height="14" fill="rgba(255,255,255,0.85)" rx="4"/>
+          <text x="243" y="215" text-anchor="middle" font-size="8.5" fill="#a07000" font-family="sans-serif" font-weight="bold">331路</text>
+          <path d="M 481 131 L 481 96 L 495 90" stroke="#1d6fa4" stroke-width="2" stroke-dasharray="7 4" fill="none" marker-end="url(#arrow-zh)"/>
+          <path d="M 530 82 L 530 70" stroke="#1d6fa4" stroke-width="1.5" stroke-dasharray="5 3" fill="none" marker-end="url(#arrow-zh)"/>
+          <path d="M 506 82 L 520 70" stroke="#ffc843" stroke-width="1.5" stroke-dasharray="5 3" fill="none" marker-end="url(#arrow-zh)"/>
+          <rect x="16" y="362" width="400" height="50" rx="8" fill="rgba(255,255,255,0.88)" stroke="rgba(0,0,0,0.07)" stroke-width="1"/>
+          <line x1="30" y1="380" x2="60" y2="380" stroke="#f5763a" stroke-width="2" stroke-dasharray="5 3"/>
+          <text x="68" y="384" font-size="9" fill="#5a4f48" font-family="sans-serif">步行路线</text>
+          <circle cx="38" cy="400" r="7" fill="#ffc843" stroke="white" stroke-width="1.5"/>
+          <text x="38" y="404" text-anchor="middle" font-size="8" fill="#3a3530" font-family="sans-serif" font-weight="bold">331</text>
+          <text x="54" y="404" font-size="9" fill="#5a4f48" font-family="sans-serif">331路公交路线</text>
+          <circle cx="168" cy="400" r="7" fill="#1d6fa4" stroke="white" stroke-width="1.5"/>
+          <text x="168" y="404" text-anchor="middle" font-size="7.5" fill="white" font-family="sans-serif" font-weight="bold">453</text>
+          <text x="184" y="404" font-size="9" fill="#5a4f48" font-family="sans-serif">453/465/466路公交</text>
+          <rect x="300" y="374" width="12" height="12" rx="3" fill="#0054A6"/>
+          <text x="320" y="384" font-size="9" fill="#5a4f48" font-family="sans-serif">CU便利店</text>
+          <rect x="300" y="394" width="12" height="12" rx="3" fill="#f5763a"/>
+          <text x="320" y="404" font-size="9" fill="#5a4f48" font-family="sans-serif">凡提摩酒店</text>
+        </svg>
+      </div>
+      <div class="map-nav" style="display:none"></div>
+    </div>
+
+    <div class="map-link-note">
+      <strong>地图应用连接说明</strong>
+      <p>Google 地图会优先按地点名称打开路线，同时保留坐标作为提高准确度的辅助信息。Naver 地图会同时接收地点名称和坐标。</p>
+    </div>
+
+    <p class="section-label">路线 ① — 331路公交</p>
+
+    <div class="route-card">
+      <div class="route-header">
+        <div class="route-num">331</div>
+        <div class="route-info">
+          <h2>从新光十字路口站出发</h2>
+          <div class="stop-tag"><span class="icon">📍</span> 酒店西侧，步行约1分钟</div>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot start">🏨</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">从酒店出发</div>
+            <div class="step-desc">从正门出发，沿连三路向西直行</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot bus">🚌</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">新光十字路口公交站</div>
+            <div class="step-desc">
+              步行约1分钟（80米）<br>
+              乘坐 <span class="chip chip-bus">331路</span> 公交<br>
+              <span class="chip chip-time">约10分钟</span>
+              <span class="chip chip-fare">₩1,200</span>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot end">✈</div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">到达济州国际机场</div>
+            <div class="step-desc">在机场1层公交站下车</div>
+          </div>
+        </div>
+      </div>
+      <div class="route-nav">
+        <a class="route-nav-btn google" href="#" onclick="openGoogleRoute1(event)">
+          <svg width="15" height="15" viewBox="0 0 48 48"><path d="M44 24c0-11.05-8.95-20-20-20S4 12.95 4 24s8.95 20 20 20 20-8.95 20-20z" fill="#4285F4"/><path d="M24 14c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10z" fill="#fff"/></svg>
+          Google地图
+        </a>
+        <a class="route-nav-btn naver" href="#" onclick="openNaverRoute1(event)">
+          <svg width="15" height="15" viewBox="0 0 24 24"><path d="M13.52 12.285L10.144 7H7v10h3.48V12.715L14.256 18H17V8h-3.48v4.285z" fill="#009944"/></svg>
+          Naver地图
+        </a>
+      </div>
+    </div>
+
+    <p class="section-label">路线 ② — 453 · 465 · 466路公交</p>
+
+    <div class="route-card">
+      <div class="route-header">
+        <div class="route-num multi">
+          <span>453</span>
+          <span>465</span>
+          <span>466</span>
+        </div>
+        <div class="route-info">
+          <h2>从涟洞入口站出发</h2>
+          <div class="stop-tag"><span class="icon">📍</span> 酒店东侧，步行约8分钟</div>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot start">🏨</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">从酒店出发</div>
+            <div class="step-desc">从正门出发，沿连三路向东直行</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot bus blue">🚌</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">涟洞入口公交站</div>
+            <div class="step-desc">
+              步行约8分钟（650米）<br>
+              乘坐最先到达的一辆：
+              <span class="chip chip-bus blue">453路</span>
+              <span class="chip chip-bus blue">465路</span>
+              <span class="chip chip-bus blue">466路</span><br>
+              <span class="chip chip-time">约10~15分钟</span>
+              <span class="chip chip-fare">₩1,200</span>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-line">
+            <div class="step-dot end">✈</div>
+          </div>
+          <div class="step-body">
+            <div class="step-title">到达济州国际机场</div>
+            <div class="step-desc">在机场1层公交站下车</div>
+          </div>
+        </div>
+      </div>
+      <div class="route-nav">
+        <a class="route-nav-btn google" href="#" onclick="openGoogleRoute2(event)">
+          <svg width="15" height="15" viewBox="0 0 48 48"><path d="M44 24c0-11.05-8.95-20-20-20S4 12.95 4 24s8.95 20 20 20 20-8.95 20-20z" fill="#4285F4"/><path d="M24 14c-5.52 0-10 4.48-10 10s4.48 10 10 10 10-4.48 10-10-4.48-10-10-10z" fill="#fff"/></svg>
+          Google地图
+        </a>
+        <a class="route-nav-btn naver" href="#" onclick="openNaverRoute2(event)">
+          <svg width="15" height="15" viewBox="0 0 24 24"><path d="M13.52 12.285L10.144 7H7v10h3.48V12.715L14.256 18H17V8h-3.48v4.285z" fill="#009944"/></svg>
+          Naver地图
+        </a>
+      </div>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-icon">💡</div>
+      <div class="tip-text">
+        <strong>乘车提示</strong><br>
+        可使用现金或交通卡（T-money）。两条线路均约需10–15分钟到达机场。使用交通卡可享受换乘优惠。
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <strong>济州凡提摩酒店及公寓</strong><br>
+    韩国济州特别自治道济州市连三路14号
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
